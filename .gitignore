@@ -1,0 +1,17 @@
+# IDE and editor settings
+.vs/
+.vscode/
+.idea/
+
+# .NET / C# build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.csproj
+*.sln
+
+# OS-generated files
+Thumbs.db
+Desktop.ini
